@@ -1,0 +1,20 @@
+{
+"STD001":{
+"Name" : "Shaik Sadik",
+"Age" : 22,
+"City" : "Hyderabad",
+"Assignments" : 20
+},
+"STD002":{
+"Name" : "Shaffe Shaik",
+"Age" : 21,
+"City" : "Bangalore",
+"Assignments" : 15
+},
+"STD003":{
+"Name" : "Shaffe ",
+"Age" : 24,
+"City" : "Bangalore",
+"Assignments" : 15
+}
+}
